@@ -1,0 +1,18 @@
+# Black Sabbath-War Pigs-11-12-2026
+#
+# Change [off] to [play] for every part that people should play.
+#   [play] = people can play it
+#   [off]  = only heard in the background
+#   [mute] = not heard at all
+#
+# You can also correct a name, for example "Alto Sax". The app picks the
+# instrument from it. Keep the numbers.
+
+1. Ozzy Osbourne | Vocals [off]
+2. Tony Iommi | Gibson Les Paul SG Custom | Fuzz Guitar (RC) [off]
+3. Tony Iommi | Gibson Les Paul SG Custom | Fuzz Guitar (LC) [off]
+4. Tony Iommi | Gibson Les Paul SG Custom | Guitar Fills [off]
+5. Geezer Butler | Fender Precision | Bass (Center) [off]
+6. Geezer Butler | Fender Precision | Bass (LC) [off]
+7. Rodger Bain & Tom Allom | Air-Raid Siren (FX) [off]
+8. Bill Ward | Ludwig Grey Ripple | Drums [off]
