@@ -1,0 +1,26 @@
+# Santana-Smooth-07-18-2026
+#
+# Change [off] to [play] for every part that people should play.
+#   [play] = people can play it
+#   [off]  = only heard in the background
+#   [mute] = not heard at all
+#
+# You can also correct a name, for example "Alto Sax". The app picks the
+# instrument from it. Keep the numbers.
+
+1. Brass [off]
+2. Brass [off]
+3. Brass [off]
+4. Brass [off]
+5. Brass [off]
+6. Guitar [off]
+7. Guitar [off]
+8. Bass [off]
+9. Bass [off]
+10. Organ [off]
+11. Organ [off]
+12. Piano [off]
+13. Piano [off]
+14. Brass [off]
+15. Brass [off]
+16. Rodney Holmes | Drums | 1990 Tama Starclassic Performer [off]

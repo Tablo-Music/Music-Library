@@ -1,0 +1,20 @@
+# The Specials-Gangsters-04-27-2023
+#
+# Change [off] to [play] for every part that people should play.
+#   [play] = people can play it
+#   [off]  = only heard in the background
+#   [mute] = not heard at all
+#
+# You can also correct a name, for example "Alto Sax". The app picks the
+# instrument from it. Keep the numbers.
+
+1. Lead Guitar [off]
+2. Second Lead Guitar [off]
+3. Scratch Guitar [off]
+4. Rhythm Guitar [off]
+5. Drawbar Organ [off]
+6. Organ Solo [off]
+7. Vocals [off]
+8. Scat Vocals [off]
+9. Bass Guitar [off]
+10. Drums [off]
