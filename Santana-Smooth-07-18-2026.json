@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "tempo": 116,
+  "part": 0,
+  "tracks": [
+    {
+      "name": "Brass",
+      "soundId": "trumpet",
+      "playAs": "trumpet",
+      "octaves": null,
+      "volume": 1,
+      "muted": false,
+      "playable": true,
+      "difficulty": "beginner"
+    },
+    {
+      "name": "Brass",
+      "soundId": "alto",
+      "playAs": "alto",
+      "octaves": null,
+      "volume": 1,
+      "muted": false,
+      "playable": true,
+      "difficulty": "intermediate"
+    }
+  ]
+}
