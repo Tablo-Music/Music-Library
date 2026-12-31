@@ -1,0 +1,18 @@
+# HorrorSkunx - Hey, It's Me, It's Verity
+#
+# Change [off] to [play] for every part that people should play.
+#   [play] = people can play it
+#   [off]  = only heard in the background
+#   [mute] = not heard at all
+#
+# You can also correct a name, for example "Alto Sax". The app picks the
+# instrument from it. Keep the numbers.
+
+1. Lucent Choir [off]
+2. Choir Ahhs [off]
+3. 8-Bit Triangle [off]
+4. Clean Guitar [off]
+5. Lucent Choir 2 [off]
+6. 2023 Drum Kit [off]
+7. Upright Piano [off]
+8. Alto Sax [off]
